@@ -16,7 +16,7 @@ driving forces and kinetic transport pathways.
 
 Please see details in and cite:
 
-N. Marschall, R. Darvishi Kamachali, *Why High-Entropy Alloys May Decompose Slower: Misalignment of Early-Pathways and Equilibrium Stages* (2026, in preparation).
+N. Marschall, R. Darvishi Kamachali, *Why high entropy alloys may decompose slower: Misalignment of early-pathways and equilibrium stages*, Acta Materialia 321 (2026) 122797. [doi:10.1016/j.actamat.2026.122797](https://doi.org/10.1016/j.actamat.2026.122797)
 
 This development sits alongside [`phase5d`](https://github.com/nmmatters/phase5d) (5D
 phase-diagram visualization), which handles the equilibrium/phase-stability
@@ -335,10 +335,21 @@ MIT — see [LICENSE](LICENSE).
 ## Citation
 
 If you use **early5d** in your research and publish the results, please cite
-the manuscript this repository accompanies. A journal article is in
-preparation; this section will be updated with the full reference and DOI
-when it is available. Until then, please cite the repository directly — see
-[`CITATION.cff`](CITATION.cff).
+the paper this repository accompanies:
+
+```bibtex
+@article{marschall2026early,
+  author  = {Marschall, Niklas and Darvishi Kamachali, Reza},
+  title   = {Why high entropy alloys may decompose slower: Misalignment of early-pathways and equilibrium stages},
+  journal = {Acta Materialia},
+  volume  = {321},
+  pages   = {122797},
+  year    = {2026},
+  doi     = {10.1016/j.actamat.2026.122797}
+}
+```
+
+To cite the software itself, see [`CITATION.cff`](CITATION.cff).
 
 ---
 

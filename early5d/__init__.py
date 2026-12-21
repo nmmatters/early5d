@@ -1,8 +1,9 @@
 """early5d: early-stage analysis of the linearized multi-component Cahn-Hilliard equation.
 
-Companion code for N. Marschall & R. Darvishi Kamachali, "Why High-Entropy
-Alloys May Decompose Slower: Misalignment of Early-Pathways and Equilibrium
-Stages" (2026, in preparation).
+Companion code for N. Marschall & R. Darvishi Kamachali, "Why high entropy
+alloys may decompose slower: Misalignment of early-pathways and equilibrium
+stages", Acta Materialia 321 (2026) 122797,
+https://doi.org/10.1016/j.actamat.2026.122797.
 """
 
 from early5d import (
@@ -23,8 +24,9 @@ __all__ = [
 def cite():
     """Print the citation for this software."""
     print(
-        "N. Marschall, R. Darvishi Kamachali, \"Why High-Entropy Alloys May "
-        "Decompose Slower: Misalignment of Early-Pathways and Equilibrium "
-        "Stages\" (2026, in preparation).\n"
+        "N. Marschall, R. Darvishi Kamachali, \"Why high entropy alloys may "
+        "decompose slower: Misalignment of early-pathways and equilibrium "
+        "stages\", Acta Materialia 321 (2026) 122797. "
+        "https://doi.org/10.1016/j.actamat.2026.122797\n"
         "Software: https://github.com/nmmatters/early5d"
     )

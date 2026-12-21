@@ -1,9 +1,21 @@
 cff-version: 1.2.0
 message: >-
   If you use early5d in your research and publish the results,
-  please cite the paper this software accompanies. A journal
-  article is in preparation; this entry will be updated when it
-  is available.
+  please cite the paper this software accompanies (see
+  preferred-citation).
+preferred-citation:
+  type: article
+  title: "Why high entropy alloys may decompose slower: Misalignment of early-pathways and equilibrium stages"
+  authors:
+    - family-names: Marschall
+      given-names: Niklas
+    - family-names: Darvishi Kamachali
+      given-names: Reza
+  journal: "Acta Materialia"
+  volume: 321
+  start: 122797
+  year: 2026
+  doi: "10.1016/j.actamat.2026.122797"
 type: software
 title: "early5d: early-stage analysis of the linearized multi-component Cahn-Hilliard equation"
 authors:
